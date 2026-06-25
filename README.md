@@ -25,6 +25,6 @@ I bridge the gap between building high-performance web applications and ensuring
 ### 📬 Connect With Me
 
 - **Handle:** `oussama.dev`
-- **GitHub:** [oussama.dev00](https://github.com/oussama.dev00)
+- **GitHub:** [oussama.dev00](https://github.com/oussama1603)
 
 *"Building the visual web, securing the underlying infrastructure."*
