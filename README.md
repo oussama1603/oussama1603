@@ -1,4 +1,4 @@
-# Hey there, I'm Oussama 👋
+# Hey there, I'm Ryze 👋
 
 ### 🚀 Full-Stack Web Developer & Information Security Engineer
 
